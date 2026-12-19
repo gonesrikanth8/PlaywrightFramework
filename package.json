@@ -1,0 +1,19 @@
+{
+  "name": "playwright-ts-flow-framework",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "clean": "node -e \"for (const path of ['test-results', 'playwright-report', '.playwright-mcp']) require('node:fs').rmSync(path, { recursive: true, force: true })\"",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:debug": "playwright test --debug",
+    "test:report": "playwright show-report",
+    "type-check": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.62.1",
+    "@types/node": "^26.3.0",
+    "typescript": "^5.8.3"
+  }
+}
